@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["id", "userId", "date", "products"],
+  "properties": {
+    "id": {"type": "integer", "minimum": 1},
+    "userId": {"type": "integer", "minimum": 1},
+    "date": {"type": "string", "format": "date"},
+    "products": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["productId", "quantity"],
+        "properties": {
+          "productId": {"type": "integer", "minimum": 1},
+          "quantity": {"type": "integer", "minimum": 1}
+        },
+        "additionalProperties": false
+      }
+    }
+  ,
+    "__v": {"type": "integer"}
+  },
+  "additionalProperties": true
+}

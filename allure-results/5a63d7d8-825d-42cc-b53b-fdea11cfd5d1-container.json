@@ -1,0 +1,1 @@
+{"uuid": "532d2e02-4e2b-44b9-a96b-11e129c676c1", "children": ["9ff10786-bd4d-416c-94d2-aecd33ab31c2"], "befores": [{"name": "caplog", "status": "passed", "start": 1761824356422, "stop": 1761824356422}], "afters": [{"name": "caplog::0", "status": "passed", "start": 1761824357529, "stop": 1761824357529}], "start": 1761824356422, "stop": 1761824357529}

@@ -1,0 +1,7 @@
+{
+  "email": "testuser@example.com",
+  "username": "testuser",
+  "password": "Test1234",
+  "name": {"firstname": "Test", "lastname": "User"},
+  "address": {"city": "Testville", "street": "123 Test St", "zipcode": "12345"}
+}
